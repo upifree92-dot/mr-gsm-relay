@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: mr-gsm-tool-relay
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
